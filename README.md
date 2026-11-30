@@ -12,10 +12,15 @@ A native macOS app for the MIT Coffee Can Radar, with three ways of running the 
   migration algorithm, with optional autofocus, SVA and matrix pencil super-resolution. It is
   checked against MIT's example data set; details are in [CoffeeCanSAR/README.md](CoffeeCanSAR/README.md).
 
+**Demo video:** [Coffee Can RTI DTI SAR Imaging on YouTube](https://youtu.be/0zTPzomLPGo)
+
+**Original course:** [MIT OpenCourseWare RES.LL-003, Build a Small Radar System Capable of Sensing
+Range, Doppler, and Synthetic Aperture Radar Imaging (IAP 2011): Doppler radar using the coffee can
+radar](https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/resources/doppler-radar-using-the-coffee-can-radar/)
+
 **This app supersedes the earlier Coffee Can Radar RTI and stand-alone Coffee Can SAR apps;**
 use it for all new work. It is built from `CoffeeCanRadar.xcodeproj` (the RTI app's project,
-renamed). The SAR code now lives in `CoffeeCanRadar/SAR/`, and the SAR settings carry over the
-first time the combined app runs. The old stand-alone SAR project in `CoffeeCanSAR/` is kept for
+renamed). The SAR code now lives in `CoffeeCanRadar/SAR/`. The old stand-alone SAR project in `CoffeeCanSAR/` is kept for
 reference only and is no longer updated.
 
 ## Features
