@@ -1,6 +1,30 @@
 # Coffee Can RTI DTI SAR Imaging
 
-A native macOS app for the MIT Coffee Can Radar, with three ways of running the radar:
+## Download
+
+**[Go to the latest release →](https://github.com/charvatgMIT/coffee-can-rti-dti-sar-imaging/releases/latest)**
+and download one of the two files listed under **Assets** at the bottom of that page. You don't need
+Xcode or any programming tools.
+
+| Version | File | Runs on |
+| --- | --- | --- |
+| **Mac app** | `Coffee-Can-RTI-DTI-SAR-Imaging-<date>.dmg` | Macs with macOS 14 (Sonoma) or later, Apple Silicon or Intel |
+| **Web page** | `coffee-can-radar.html` | Windows, Mac, Linux or Chromebook, in Chrome or Edge |
+
+**Mac app:** open the .dmg and drag the app onto Applications. The first time, macOS won't open it
+because it isn't signed with an Apple Developer ID yet: go to **System Settings → Privacy & Security**,
+click **Open Anyway** next to the app, and confirm. Allow microphone access when asked; that's how the
+app reads the radar through the USB audio interface (such as the Behringer UCA222).
+
+**Web page:** save `coffee-can-radar.html` and double-click it to open it in Chrome or Edge. Nothing to
+install. Press **Start** and allow microphone access when asked. **Simulate** and **Open recording…**
+work in any browser.
+
+Neither version records or uploads your radar data; only your settings are saved.
+
+## About
+
+A native macOS app (and a [web version](#web-version-windows-mac-linux)) for the MIT Coffee Can Radar, with three ways of running the radar:
 
 - **Radar (RTI):** FMCW ranging. It reads the sync and IF channels from a USB audio interface
   (tested with a Behringer UCA222) in real time, triggers on the sync square wave, and shows the
